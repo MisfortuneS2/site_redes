@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <title>IO-Link</title>
+</head>
+
+<body>
+<header>
+    <nav class="menu">
+        <div class="categoria">
+            <a href="#">Bloco A</a>
+
+            <div class="submenu">
+                <a href="../bloco_a/ethernet.html">Ethernet</a>
+                <a href="../bloco_a/fibra_optica.html">Fibra optica</a>
+                <a href="../bloco_a/wifi.html">Wi-Fi</a>
+            </div>
+        </div>
+
+        <div class="categoria">
+            <a href="#">Bloco B</a>
+
+            <div class="submenu">
+                <a href="../bloco_b/profinet.html">Profinet</a>
+                <a href="../bloco_b/ethernetip.html">Ethernet/IP</a>
+                <a href="../bloco_b/modbusrtu.html">Modbus RTU</a>
+                <a href="../bloco_b/profibusdp.html">Profibus DP</a>
+                <a href="../bloco_b/profibuspa.html">Profibus PA</a>
+                <a href="../bloco_b/hart.html">HART</a>
+                <a href="../bloco_b/foundation.html">FOUNDATION Fieldbus</a>
+                <a href="../bloco_b/asi.html">AS-i</a>
+                <a href="../bloco_b/iolink.html">IO-Link</a>
+                <a href="../bloco_b/devicenet.html">DeviceNet</a>
+                <a href="../bloco_b/ethercat.html">EtherCAT</a>
+                <a href="../bloco_b/modbustcp.html">Modbus TCP</a>
+                <a href="../bloco_b/canopen.html">CANopen</a>
+                <a href="../bloco_b/mqtt.html">MQTT</a>
+                <a href="../bloco_b/opcua.html">OPC UA</a>
+                <a href="../bloco_b/cclink.html">CC-Link</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <h1>IO-Link</h1>
+    <br>
+    <h2><i>O que é?</i></h2>
+    <br>
+    <p>O IO-Link é uma tecnologia de comunicação utilizada para conectar sensores e atuadores inteligentes aos sistemas de automação.</p>
+    <br>
+    <p>Ele permite que os equipamentos enviem não apenas informações básicas, mas também dados de identificação, configuração e diagnóstico.</p>
+    <br>
+    <p>Por exemplo, um sensor pode informar ao controlador que está funcionando corretamente ou que precisa de manutenção.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Estrutura física e cabeamento</i></h2>
+    <br>
+    <p>Utiliza cabos comuns de três fios, geralmente sem blindagem.</p>
+    <br>
+    <p>A conexão é feita entre um dispositivo IO-Link e uma porta de um equipamento chamado mestre IO-Link.</p>
+    <br>
+    <p>A topologia é ponto a ponto, ou seja, cada dispositivo é conectado diretamente a uma porta do mestre.</p>
+    <br>
+    <p>Os conectores mais utilizados são M5, M8 e M12, dependendo do equipamento.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Interface elétrica e transmissão de sinais </i></h2>
+    <br>
+    <p>A comunicação utiliza sinais elétricos digitais, geralmente com alimentação de 24 V em corrente contínua.</p>
+    <br>
+    <p>O mesmo cabo pode transportar alimentação e informações.</p>
+    <br>
+    <p>A comunicação acontece pelo fio chamado C/Q, que é responsável pela transmissão dos dados.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Protocolo de enlace e acesso ao meio</i></h2>
+    <br>
+    <p>O mestre IO-Link controla a comunicação com cada dispositivo conectado.</p>
+    <br>
+    <p>As informações são trocadas por meio de mensagens organizadas, que incluem dados do processo, identificação e diagnóstico.</p>
+    <br>
+    <p>Cada dispositivo possui informações próprias, que podem ser identificadas por meio de um arquivo chamado IODD.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Velocidade, distância e desempenho</i></h2>
+    <br>
+    <p>A velocidade tradicional do AS-i é de aproximadamente <b>167 kbps.</b></p>
+    <br>
+    <p>O IO-Link possui três velocidades principais:
+        <b>COM1:</b> 4,8 kbps. <br>
+        <b>COM2:</b> 38,4 kbps. <br>
+        <b>COM3:</b> 230,4 kbps. <br>
+A distância máxima entre o mestre e o dispositivo é de <b>20 metros</b>.
+</p>
+    <br>
+    <p>O tempo de comunicação depende da velocidade e da quantidade de dados enviados, podendo ser bastante rápido em aplicações com COM3.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Nível na pirâmide da automação</i></h2>
+    <br>
+    <p>Atua principalmente no <b>nível de campo</b>, conectando sensores e atuadores inteligentes aos controladores.</p>
+</main>
+<footer>
+    <br><br><br><br><br>
+    By Ana Luiza &copy; &trade;
+</footer>
+</body>
+</html>

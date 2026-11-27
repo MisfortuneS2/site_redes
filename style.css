@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Fira Code", monospace;
+    background-color: #c3a6dd;
+    color: #44285c;
+    text-align: center;
+}
+
+main {
+    padding-top: 40px;
+}
+
+header {
+    background: #64477e;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.categoria {
+    position: relative;
+    text-align: center;
+}
+
+.categoria > a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.categoria > a:hover {
+    color: #cc96ff;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 190px;
+    background: #7c589b;
+    box-shadow: 0 4px 10px #0003;
+    border-radius: 5px;
+    overflow: hidden;
+    z-index: 100;
+}
+
+.submenu a {
+    display: block;
+    padding: 12px 15px;
+    color: #e5c8ff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.submenu a:hover {
+    background: #ebd4ff;
+    color: #7a42ac;
+}
+
+.categoria:hover .submenu {
+    display: block;
+}

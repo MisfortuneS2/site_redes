@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <title>MQTT</title>
+</head>
+
+<body>
+<header>
+    <nav class="menu">
+        <div class="categoria">
+            <a href="#">Bloco A</a>
+
+            <div class="submenu">
+                <a href="../bloco_a/ethernet.html">Ethernet</a>
+                <a href="../bloco_a/fibra_optica.html">Fibra optica</a>
+                <a href="../bloco_a/wifi.html">Wi-Fi</a>
+            </div>
+        </div>
+
+        <div class="categoria">
+            <a href="#">Bloco B</a>
+
+            <div class="submenu">
+                <a href="../bloco_b/profinet.html">Profinet</a>
+                <a href="../bloco_b/ethernetip.html">Ethernet/IP</a>
+                <a href="../bloco_b/modbusrtu.html">Modbus RTU</a>
+                <a href="../bloco_b/profibusdp.html">Profibus DP</a>
+                <a href="../bloco_b/profibuspa.html">Profibus PA</a>
+                <a href="../bloco_b/hart.html">HART</a>
+                <a href="../bloco_b/foundation.html">FOUNDATION Fieldbus</a>
+                <a href="../bloco_b/asi.html">AS-i</a>
+                <a href="../bloco_b/iolink.html">IO-Link</a>
+                <a href="../bloco_b/devicenet.html">DeviceNet</a>
+                <a href="../bloco_b/ethercat.html">EtherCAT</a>
+                <a href="../bloco_b/modbustcp.html">Modbus TCP</a>
+                <a href="../bloco_b/canopen.html">CANopen</a>
+                <a href="../bloco_b/mqtt.html">MQTT</a>
+                <a href="../bloco_b/opcua.html">OPC UA</a>
+                <a href="../bloco_b/cclink.html">CC-Link</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <h1>MQTT</h1>
+    <br>
+    <h2><i>O que é?</i></h2>
+    <br>
+    <p>O MQTT é um protocolo de comunicação muito utilizado na Internet das Coisas, também conhecida como IoT.</p>
+    <br>
+    <p>Ele permite que dispositivos enviem informações para sistemas que recebem e distribuem esses dados.</p>
+    <br>
+    <p>Nas indústrias, pode ser utilizado para enviar informações de máquinas e sensores para computadores, servidores e plataformas na nuvem.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Estrutura física e cabeamento</i></h2>
+    <br>
+    <p>O MQTT não possui um tipo de cabo obrigatório, pois é um protocolo que funciona sobre redes TCP/IP.</p>
+    <br>
+    <p>Pode utilizar Ethernet, Wi-Fi, fibra óptica e outras tecnologias que permitam comunicação IP.</p>
+    <br>
+    <p>Os conectores dependem da rede física utilizada.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Interface elétrica e transmissão de sinais </i></h2>
+    <br>
+    <p>O MQTT não define diretamente os sinais elétricos ou a alimentação dos equipamentos.</p>
+    <br>
+    <p>Essas características dependem da tecnologia utilizada na conexão, como Ethernet ou Wi-Fi.</p>
+    <br>
+    <p>Por isso, a alimentação é normalmente independente da comunicação, embora algumas redes físicas possam permitir o compartilhamento de energia e dados.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Protocolo de enlace e acesso ao meio</i></h2>
+    <br>
+    <p>O MQTT utiliza um modelo chamado publicação e assinatura (publish/subscribe).</p>
+    <br>
+    <p>Funciona da seguinte maneira:
+    Um dispositivo publica uma informação. <br>
+    Um servidor chamado broker recebe essa informação. <br>
+    Outros dispositivos inscritos naquele assunto recebem a mensagem. <br>
+Por exemplo, um sensor pode publicar a temperatura de uma máquina, e um sistema de supervisão pode receber essa informação automaticamente.
+</p>
+    <br>
+    <p>O protocolo utiliza mecanismos de confirmação de entrega chamados QoS, que possuem três níveis de qualidade de serviço.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Velocidade, distância e desempenho</i></h2>
+    <br>
+    <p>O MQTT não possui uma velocidade própria, pois depende da rede utilizada para transportar suas mensagens.</p>
+    <br>
+    <p>A distância também depende da infraestrutura de comunicação, como cabos Ethernet, Wi-Fi ou internet.</p>
+    <br>
+    <p>É indicado para monitoramento, envio de dados e integração entre sistemas, mas não é normalmente utilizado sozinho para controlar movimentos que exigem respostas imediatas.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Nível na pirâmide da automação</i></h2>
+    <br>
+    <p>Atua principalmente nos <b>níveis de supervisão e integração</b>, especialmente na comunicação com sistemas IIoT e plataformas em nuvem.</p>
+</main>
+<footer>
+    <br><br><br><br><br>
+    By Ana Luiza &copy; &trade;
+</footer>
+</body>
+</html>

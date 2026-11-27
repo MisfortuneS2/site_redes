@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <title>Modbus RTU</title>
+</head>
+
+<body>
+<header>
+    <nav class="menu">
+        <div class="categoria">
+            <a href="#">Bloco A</a>
+
+            <div class="submenu">
+                <a href="../bloco_a/ethernet.html">Ethernet</a>
+                <a href="../bloco_a/fibra_optica.html">Fibra optica</a>
+                <a href="../bloco_a/wifi.html">Wi-Fi</a>
+            </div>
+        </div>
+
+        <div class="categoria">
+            <a href="#">Bloco B</a>
+
+            <div class="submenu">
+                <a href="../bloco_b/profinet.html">Profinet</a>
+                <a href="../bloco_b/ethernetip.html">Ethernet/IP</a>
+                <a href="../bloco_b/modbusrtu.html">Modbus RTU</a>
+                <a href="../bloco_b/profibusdp.html">Profibus DP</a>
+                <a href="../bloco_b/profibuspa.html">Profibus PA</a>
+                <a href="../bloco_b/hart.html">HART</a>
+                <a href="../bloco_b/foundation.html">FOUNDATION Fieldbus</a>
+                <a href="../bloco_b/asi.html">AS-i</a>
+                <a href="../bloco_b/iolink.html">IO-Link</a>
+                <a href="../bloco_b/devicenet.html">DeviceNet</a>
+                <a href="../bloco_b/ethercat.html">EtherCAT</a>
+                <a href="../bloco_b/modbustcp.html">Modbus TCP</a>
+                <a href="../bloco_b/canopen.html">CANopen</a>
+                <a href="../bloco_b/mqtt.html">MQTT</a>
+                <a href="../bloco_b/opcua.html">OPC UA</a>
+                <a href="../bloco_b/cclink.html">CC-Link</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <h1>Modbus RTU</h1>
+    <br>
+    <h2><i>O que é?</i></h2>
+    <br>
+    <p>O Modbus RTU é um protocolo de comunicação muito utilizado na automação industrial.</p>
+    <br>
+    <p>Ele permite que equipamentos como CLPs, sensores, medidores de energia e inversores troquem informações.</p>
+    <br>
+    <p>É conhecido por ser simples, econômico e fácil de implementar.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Estrutura física e cabeamento</i></h2>
+    <br>
+    <p>Utiliza principalmente comunicação serial por cabos de par trançado.</p>
+    <br>
+    <p>O padrão elétrico mais utilizado é o <b>RS-485</b>, que permite conectar vários equipamentos no mesmo barramento.</p>
+    <br>
+    <p>Os conectores podem variar de acordo com o fabricante, sendo comum encontrar bornes e conectores DB9.</p>
+    <br>
+    <p>A topologia mais utilizada é o barramento linear, com resistores de terminação nas extremidades.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Interface elétrica e transmissão de sinais </i></h2>
+    <br>
+    <p>O Modbus RTU geralmente utiliza sinais elétricos diferenciais através do <b>RS-485.</b></p>
+    <br>
+    <p>Isso significa que a informação é transmitida pela diferença de tensão entre dois fios, ajudando a reduzir interferências.</p>
+    <br>
+    <p>A alimentação dos equipamentos normalmente é separada da comunicação.</p>
+    <br>
+    <p>É recomendável utilizar cabos adequados, aterramento e blindagem quando necessário.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Protocolo de enlace e acesso ao meio</i></h2>
+    <br>
+    <p>O funcionamento tradicional utiliza o modelo mestre-escravo, também conhecido atualmente como cliente-servidor.</p>
+    <br>
+    <p>O mestre solicita informações e os escravos respondem quando são chamados.</p>
+    <br>
+    <p>As mensagens possuem endereço do dispositivo, código da função, dados e um sistema de verificação de erros chamado CRC.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Velocidade, distância e desempenho</i></h2>
+    <br>
+    <p>As velocidades mais comuns incluem 9.600, 19.200 e 38.400 bits por segundo, podendo existir outras configurações.</p>
+    <br>
+    <p>No RS-485, a distância pode chegar a aproximadamente 1.200 metros em condições adequadas, dependendo da velocidade, do cabo e da instalação.</p>
+    <br>
+    <p>O Modbus RTU não é considerado uma rede de tempo real rigoroso, pois o tempo de resposta depende da quantidade de dispositivos e das solicitações realizadas.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Nível na pirâmide da automação</i></h2>
+    <br>
+    <p>Atua principalmente no <b>nível de campo e controle</b>, conectando sensores, medidores, inversores e CLPs.</p>
+</main>
+<footer>
+    <br><br><br><br><br>
+    By Ana Luiza &copy; &trade;
+</footer>
+</body>
+</html>

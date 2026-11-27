@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <title>Modbus TCP</title>
+</head>
+
+<body>
+<header>
+    <nav class="menu">
+        <div class="categoria">
+            <a href="#">Bloco A</a>
+
+            <div class="submenu">
+                <a href="../bloco_a/ethernet.html">Ethernet</a>
+                <a href="../bloco_a/fibra_optica.html">Fibra optica</a>
+                <a href="../bloco_a/wifi.html">Wi-Fi</a>
+            </div>
+        </div>
+
+        <div class="categoria">
+            <a href="#">Bloco B</a>
+
+            <div class="submenu">
+                <a href="../bloco_b/profinet.html">Profinet</a>
+                <a href="../bloco_b/ethernetip.html">Ethernet/IP</a>
+                <a href="../bloco_b/modbusrtu.html">Modbus RTU</a>
+                <a href="../bloco_b/profibusdp.html">Profibus DP</a>
+                <a href="../bloco_b/profibuspa.html">Profibus PA</a>
+                <a href="../bloco_b/hart.html">HART</a>
+                <a href="../bloco_b/foundation.html">FOUNDATION Fieldbus</a>
+                <a href="../bloco_b/asi.html">AS-i</a>
+                <a href="../bloco_b/iolink.html">IO-Link</a>
+                <a href="../bloco_b/devicenet.html">DeviceNet</a>
+                <a href="../bloco_b/ethercat.html">EtherCAT</a>
+                <a href="../bloco_b/modbustcp.html">Modbus TCP</a>
+                <a href="../bloco_b/canopen.html">CANopen</a>
+                <a href="../bloco_b/mqtt.html">MQTT</a>
+                <a href="../bloco_b/opcua.html">OPC UA</a>
+                <a href="../bloco_b/cclink.html">CC-Link</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <h1>Modbus TCP</h1>
+    <br>
+    <h2><i>O que é?</i></h2>
+    <br>
+    <p>O Modbus TCP é uma versão do protocolo Modbus que utiliza redes Ethernet e TCP/IP para transmitir informações.</p>
+    <br>
+    <p>Ele permite que equipamentos industriais, como CLPs, computadores, medidores e inversores, troquem dados através de uma rede cabeada.</p>
+    <br>
+    <p>É bastante utilizado por ser simples e compatível com diferentes fabricantes.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Estrutura física e cabeamento</i></h2>
+    <br>
+    <p>Utiliza cabos Ethernet de par trançado, como UTP e STP.</p>
+    <br>
+    <p>Os conectores mais comuns são <b>RJ45.</b></p>
+    <br>
+    <p>Também pode utilizar fibra óptica, dependendo dos equipamentos.</p>
+    <br>
+    <p>A topologia mais comum é a estrela, com os dispositivos conectados a um switch.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Interface elétrica e transmissão de sinais </i></h2>
+    <br>
+    <p>A comunicação acontece por sinais elétricos nos cabos Ethernet ou por luz na fibra óptica.</p>
+    <br>
+    <p>A alimentação dos equipamentos normalmente é independente da transmissão de dados.</p>
+    <br>
+    <p>A utilização de cabos blindados pode ajudar a reduzir interferências em ambientes industriais.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Protocolo de enlace e acesso ao meio</i></h2>
+    <br>
+    <p>O Modbus TCP utiliza o protocolo TCP/IP para transportar as mensagens.</p>
+    <br>
+    <p>O equipamento cliente envia uma solicitação e o servidor responde com as informações pedidas.</p>
+    <br>
+    <p>As mensagens possuem identificação, código da função e dados.</p>
+    <br>
+    <p>Diferentemente do Modbus RTU, a versão TCP utiliza mecanismos de verificação e controle fornecidos pelo próprio TCP e não utiliza o CRC de mensagem do formato RTU.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Velocidade, distância e desempenho</i></h2>
+    <br>
+    <p>A velocidade depende da rede Ethernet utilizada, podendo ser de <b>100 Mbps, 1 Gbps ou outras velocidades compatíveis.</b></p>
+    <br>
+    <p>Com cabo de cobre Ethernet tradicional, a distância é geralmente de até 100 metros por segmento.</p>
+    <br>
+    <p>Não é uma rede determinística por padrão, pois o tempo de resposta depende do tráfego, dos equipamentos e da configuração da rede.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Nível na pirâmide da automação</i></h2>
+    <br>
+    <p>Atua principalmente nos <b>níveis de controle e supervisão</b>, permitindo a comunicação entre CLPs, computadores e sistemas de monitoramento.</p>
+</main>
+<footer>
+    <br><br><br><br><br>
+    By Ana Luiza &copy; &trade;
+</footer>
+</body>
+</html>

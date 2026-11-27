@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <title>FOUNDATION Fieldbus</title>
+</head>
+
+<body>
+<header>
+    <nav class="menu">
+        <div class="categoria">
+            <a href="#">Bloco A</a>
+
+            <div class="submenu">
+                <a href="../bloco_a/ethernet.html">Ethernet</a>
+                <a href="../bloco_a/fibra_optica.html">Fibra optica</a>
+                <a href="../bloco_a/wifi.html">Wi-Fi</a>
+            </div>
+        </div>
+
+        <div class="categoria">
+            <a href="#">Bloco B</a>
+
+            <div class="submenu">
+                <a href="../bloco_b/profinet.html">Profinet</a>
+                <a href="../bloco_b/ethernetip.html">Ethernet/IP</a>
+                <a href="../bloco_b/modbusrtu.html">Modbus RTU</a>
+                <a href="../bloco_b/profibusdp.html">Profibus DP</a>
+                <a href="../bloco_b/profibuspa.html">Profibus PA</a>
+                <a href="../bloco_b/hart.html">HART</a>
+                <a href="../bloco_b/foundation.html">FOUNDATION Fieldbus</a>
+                <a href="../bloco_b/asi.html">AS-i</a>
+                <a href="../bloco_b/iolink.html">IO-Link</a>
+                <a href="../bloco_b/devicenet.html">DeviceNet</a>
+                <a href="../bloco_b/ethercat.html">EtherCAT</a>
+                <a href="../bloco_b/modbustcp.html">Modbus TCP</a>
+                <a href="../bloco_b/canopen.html">CANopen</a>
+                <a href="../bloco_b/mqtt.html">MQTT</a>
+                <a href="../bloco_b/opcua.html">OPC UA</a>
+                <a href="../bloco_b/cclink.html">CC-Link</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <h1>FOUNDATION Fieldbus (H1 e HSE)</h1>
+    <br>
+    <h2><i>O que é?</i></h2>
+    <br>
+    <p>O FOUNDATION Fieldbus é um sistema de comunicação digital utilizado principalmente em indústrias que trabalham com processos, como fábricas químicas, de alimentos, petróleo e gás.</p>
+    <br>
+    <p>Ele permite conectar instrumentos de medição e controle, possibilitando que vários equipamentos compartilhem informações pela mesma rede.</p>
+    <br>
+    <p>Possui duas versões principais: H1 e HSE.
+        <br>
+ <b>H1:</b> utilizada para conectar instrumentos diretamente no campo.
+ <br>
+ <b>HSE:</b> utiliza Ethernet de alta velocidade para conectar controladores, sistemas e outras redes.
+</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Estrutura física e cabeamento</i></h2>
+    <br>
+    <p>A versão H1 utiliza cabos de par trançado com dois fios, geralmente com blindagem.</p>
+    <br>
+    <p>A topologia mais utilizada é o barramento, podendo também utilizar derivações para conectar os instrumentos.</p>
+    <br>
+    <p>A versão HSE utiliza cabos Ethernet, normalmente de par trançado, e pode utilizar fibra óptica.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Interface elétrica e transmissão de sinais </i></h2>
+    <br>
+    <p>Na versão H1, os dados são transmitidos por sinais digitais utilizando o padrão Manchester, com velocidade de <b>31,25 kbps</b>.</p>
+    <br>
+    <p>Uma característica importante é que o mesmo cabo pode transmitir dados e fornecer energia aos instrumentos.</p>
+    <br>
+    <p>A versão HSE utiliza sinais elétricos ou ópticos da Ethernet, dependendo do meio utilizado. Sua alimentação é normalmente separada.</p>
+    <br>
+    <p>A blindagem e o aterramento ajudam a evitar interferências elétricas.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Protocolo de enlace e acesso ao meio</i></h2>
+    <br>
+    <p>O FOUNDATION Fieldbus H1 utiliza um sistema chamado LAS (Link Active Scheduler), responsável por organizar o momento em que cada equipamento pode transmitir informações.</p>
+    <br>
+    <p>Isso evita que vários instrumentos transmitam ao mesmo tempo.</p>
+    <br>
+    <p>A rede também possui mensagens de identificação, dados e verificação de erros.</p>
+    <br>
+    <p>O HSE utiliza a estrutura Ethernet e os mecanismos de comunicação dessa tecnologia.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Velocidade, distância e desempenho</i></h2>
+    <br>
+    <p>O H1 trabalha com velocidade de <b>31,25 kbps.</b></p>
+    <br>
+    <p>O HSE trabalha com <b>100 Mbps</b>.</p>
+    <br>
+    <p>A distância do H1 pode chegar a aproximadamente 1.900 metros em determinadas condições de instalação. Já o HSE segue os limites da Ethernet utilizada.</p>
+    <br>
+    <p>É uma tecnologia adequada para processos industriais que precisam de comunicação organizada e confiável.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Nível na pirâmide da automação</i></h2>
+    <br>
+    <p>O H1 atua principalmente no <b>nível de campo</b>, enquanto o HSE pode atuar nos <b>níveis de controle e supervisão.</b></p>
+</main>
+<footer>
+    <br><br><br><br><br>
+    By Ana Luiza &copy; &trade;
+</footer>
+</body>
+</html>

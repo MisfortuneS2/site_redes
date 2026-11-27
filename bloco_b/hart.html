@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <title>HART</title>
+</head>
+
+<body>
+<header>
+    <nav class="menu">
+        <div class="categoria">
+            <a href="#">Bloco A</a>
+
+            <div class="submenu">
+                <a href="../bloco_a/ethernet.html">Ethernet</a>
+                <a href="../bloco_a/fibra_optica.html">Fibra optica</a>
+                <a href="../bloco_a/wifi.html">Wi-Fi</a>
+            </div>
+        </div>
+
+        <div class="categoria">
+            <a href="#">Bloco B</a>
+
+            <div class="submenu">
+                <a href="../bloco_b/profinet.html">Profinet</a>
+                <a href="../bloco_b/ethernetip.html">Ethernet/IP</a>
+                <a href="../bloco_b/modbusrtu.html">Modbus RTU</a>
+                <a href="../bloco_b/profibusdp.html">Profibus DP</a>
+                <a href="../bloco_b/profibuspa.html">Profibus PA</a>
+                <a href="../bloco_b/hart.html">HART</a>
+                <a href="../bloco_b/foundation.html">FOUNDATION Fieldbus</a>
+                <a href="../bloco_b/asi.html">AS-i</a>
+                <a href="../bloco_b/iolink.html">IO-Link</a>
+                <a href="../bloco_b/devicenet.html">DeviceNet</a>
+                <a href="../bloco_b/ethercat.html">EtherCAT</a>
+                <a href="../bloco_b/modbustcp.html">Modbus TCP</a>
+                <a href="../bloco_b/canopen.html">CANopen</a>
+                <a href="../bloco_b/mqtt.html">MQTT</a>
+                <a href="../bloco_b/opcua.html">OPC UA</a>
+                <a href="../bloco_b/cclink.html">CC-Link</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <h1>HART e WirelessHART</h1>
+    <br>
+    <h2><i>O que é?</i></h2>
+    <br>
+    <p>O HART é um protocolo utilizado para permitir a comunicação digital com instrumentos industriais que também trabalham com o sinal analógico de 4 a 20 mA</p>
+    <br>
+    <p>Ele permite transmitir informações adicionais, como configuração, diagnóstico e identificação do instrumento.</p>
+    <br>
+    <p>O WirelessHART é uma versão que utiliza comunicação sem fio, evitando a necessidade de cabos de comunicação entre os dispositivos.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Estrutura física e cabeamento</i></h2>
+    <br>
+    <p>O HART tradicional utiliza cabos de par trançado, geralmente associados ao circuito de <b>4 a 20 mA.</b></p>
+    <br>
+    <p>Pode utilizar bornes e conectores industriais.</p>
+    <br>
+    <p>O WirelessHART utiliza antenas e equipamentos de comunicação sem fio.</p>
+    <br>
+    <p>A topologia do HART tradicional depende do circuito de instrumentação, enquanto o WirelessHART utiliza uma rede em malha (mesh), na qual os dispositivos podem encaminhar informações uns dos outros.
+</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Interface elétrica e transmissão de sinais </i></h2>
+    <br>
+    <p>O HART tradicional utiliza o sinal analógico de 4 a 20 mA junto com um sinal digital sobreposto.</p>
+    <br>
+    <p>A comunicação digital utiliza a modulação FSK, baseada em frequências de áudio, permitindo que as informações digitais sejam transmitidas sem alterar o valor médio do sinal analógico.</p>
+    <br>
+    <p>O WirelessHART utiliza ondas de rádio na frequência de <b>2,4 GHz.</b></p>
+    <br>
+    <p>A alimentação dos instrumentos HART geralmente é separada da comunicação digital. No WirelessHART, os dispositivos podem utilizar baterias ou outras fontes de energia.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Protocolo de enlace e acesso ao meio</i></h2>
+    <br>
+    <p>O HART tradicional utiliza comunicação organizada entre um equipamento principal e os instrumentos.</p>
+    <br>
+    <p>O WirelessHART utiliza mecanismos de comunicação sincronizada, com divisão de tempo e canais, para organizar as transmissões e diminuir interferências.</p>
+    <br>
+    <p>As mensagens possuem identificação, dados e mecanismos de verificação de erros.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Velocidade, distância e desempenho</i></h2>
+    <br>
+    <p>O HART tradicional trabalha com uma velocidade digital de <b>1.200 bits</b> por segundo.</p>
+    <br>
+    <p>O WirelessHART possui taxa física de comunicação de <b>250 kbps.</b></p>
+    <br>
+    <p>A distância depende do cabeamento e da instalação no HART tradicional. No WirelessHART, a comunicação pode alcançar dezenas ou centenas de metros entre dispositivos, dependendo do ambiente e da formação da rede em malha.</p>
+    <br>
+    <p>São tecnologias adequadas para monitoramento e instrumentação industrial, mas não são normalmente utilizadas para controle de movimento que exige respostas extremamente rápidas.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Nível na pirâmide da automação</i></h2>
+    <br>
+    <p>Atuam principalmente no <b>nível de campo</b>, conectando instrumentos de medição e permitindo o acompanhamento dos processos industriais.</p>
+</main>
+<footer>
+    <br><br><br><br><br>
+    By Ana Luiza &copy; &trade;
+</footer>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <title>DeviceNet</title>
+</head>
+
+<body>
+<header>
+    <nav class="menu">
+        <div class="categoria">
+            <a href="#">Bloco A</a>
+
+            <div class="submenu">
+                <a href="../bloco_a/ethernet.html">Ethernet</a>
+                <a href="../bloco_a/fibra_optica.html">Fibra optica</a>
+                <a href="../bloco_a/wifi.html">Wi-Fi</a>
+            </div>
+        </div>
+
+        <div class="categoria">
+            <a href="#">Bloco B</a>
+
+            <div class="submenu">
+                <a href="../bloco_b/profinet.html">Profinet</a>
+                <a href="../bloco_b/ethernetip.html">Ethernet/IP</a>
+                <a href="../bloco_b/modbusrtu.html">Modbus RTU</a>
+                <a href="../bloco_b/profibusdp.html">Profibus DP</a>
+                <a href="../bloco_b/profibuspa.html">Profibus PA</a>
+                <a href="../bloco_b/hart.html">HART</a>
+                <a href="../bloco_b/foundation.html">FOUNDATION Fieldbus</a>
+                <a href="../bloco_b/asi.html">AS-i</a>
+                <a href="../bloco_b/iolink.html">IO-Link</a>
+                <a href="../bloco_b/devicenet.html">DeviceNet</a>
+                <a href="../bloco_b/ethercat.html">EtherCAT</a>
+                <a href="../bloco_b/modbustcp.html">Modbus TCP</a>
+                <a href="../bloco_b/canopen.html">CANopen</a>
+                <a href="../bloco_b/mqtt.html">MQTT</a>
+                <a href="../bloco_b/opcua.html">OPC UA</a>
+                <a href="../bloco_b/cclink.html">CC-Link</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <h1>DeviceNet</h1>
+    <br>
+    <h2><i>O que é?</i></h2>
+    <br>
+    <p>O DeviceNet é uma rede industrial utilizada para conectar controladores a equipamentos como sensores, atuadores, motores e módulos de entrada e saída.</p>
+    <br>
+    <p>Ele foi desenvolvido para facilitar a comunicação entre os dispositivos e diminuir a quantidade de cabos utilizados nas instalações.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Estrutura física e cabeamento</i></h2>
+    <br>
+    <p>Utiliza cabos industriais de par trançado, que possuem fios destinados à comunicação e à alimentação dos dispositivos.</p>
+    <br>
+    <p>Os cabos podem ser identificados por cores, sendo comuns os fios de comunicação CAN High e CAN Low.</p>
+    <br>
+    <p>Os conectores podem ser do tipo terminal aberto ou conectores industriais específicos.</p>
+    <br>
+    <p>A topologia mais utilizada é a linha principal com derivações, conhecida como trunkline-dropline.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Interface elétrica e transmissão de sinais </i></h2>
+    <br>
+    <p>O DeviceNet utiliza o padrão CAN, que transmite informações por sinais elétricos diferenciais.</p>
+    <br>
+    <p>Uma característica importante é que o mesmo cabo pode transportar dados e energia para os equipamentos.</p>
+    <br>
+    <p>A blindagem e o aterramento ajudam a diminuir interferências elétricas.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Protocolo de enlace e acesso ao meio</i></h2>
+    <br>
+    <p>Utiliza o protocolo CAN na camada de enlace e o CIP na comunicação industrial.</p>
+    <br>
+    <p>O acesso ao meio utiliza um sistema de prioridade das mensagens, baseado nos identificadores CAN.</p>
+    <br>
+    <p>Quando dois equipamentos tentam transmitir ao mesmo tempo, o sistema CAN consegue organizar a transmissão sem destruir a mensagem de maior prioridade.</p>
+    <br>
+    <p>Os quadros possuem identificador, dados e verificação de erros.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Velocidade, distância e desempenho</i></h2>
+    <br>
+    <p>O DeviceNet trabalha com três velocidades principais:
+    <b>125 kbps</b>. <br>
+    <b>250 kbps</b>. <br>
+    <b>500 kbps</b>. <br>
+A distância máxima depende da velocidade e do tipo de cabo. Em uma instalação com cabo grosso, pode chegar a aproximadamente 500 metros em 125 kbps.
+</p>
+    <br>
+    <p>O comprimento máximo de um segmento padrão é de 100 metros, podendo ser ampliado com repetidores e outros equipamentos adequados.</p>
+    <br>
+    <p>É adequado para aplicações de comunicação entre controladores e dispositivos de campo.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Nível na pirâmide da automação</i></h2>
+    <br>
+    <p>Atua principalmente no <b>nível de campo</b>, conectando sensores, atuadores, motores e módulos de entrada e saída.</p>
+<footer>
+    <br><br><br><br><br>
+    By Ana Luiza &copy; &trade;
+</footer>
+</body>
+</html>
