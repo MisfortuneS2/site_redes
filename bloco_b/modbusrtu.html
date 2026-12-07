@@ -36,6 +36,8 @@
                 <a href="../bloco_b/devicenet.html">DeviceNet</a>
                 <a href="../bloco_b/ethercat.html">EtherCAT</a>
                 <a href="../bloco_b/modbustcp.html">Modbus TCP</a>
+                <a href="../bloco_b/modbusrtu.html">Modbus RTU</a>
+                <a href="../bloco_b/modbusascii.html">Modbus ASCII</a>
                 <a href="../bloco_b/canopen.html">CANopen</a>
                 <a href="../bloco_b/mqtt.html">MQTT</a>
                 <a href="../bloco_b/opcua.html">OPC UA</a>
@@ -64,9 +66,13 @@
     <br>
     <p>O padrão elétrico mais utilizado é o <b>RS-485</b>, que permite conectar vários equipamentos no mesmo barramento.</p>
     <br>
-    <p>Os conectores podem variar de acordo com o fabricante, sendo comum encontrar bornes e conectores DB9.</p>
+    <p>Os conectores podem variar de acordo com o fabricante, sendo comum encontrar bornes, conectores DB9 e RJ45.</p>
     <br>
-    <p>A topologia mais utilizada é o barramento linear, com resistores de terminação nas extremidades.</p>
+    <p>A topologia mais utilizada é o barramento linear, com resistores de terminação nas extremidades para evitar interferências.</p> 
+    <br>
+    <p>Os cabos recomendados são os de par trançado blindado (STP), que ajudam a proteger a comunicação contra ruídos elétricos. A impedância característica recomendada é de aproximadamente 120 Ω.</p>
+    <br>
+    <p>Uma rede RS-485 tradicional suporta até 32 cargas unitárias por segmento, sem repetidores. O protocolo Modbus permite utilizar endereços de 1 até 247 para os dispositivos.</p>
     <br>
     <br>
     <br>
@@ -76,9 +82,15 @@
     <br>
     <p>Isso significa que a informação é transmitida pela diferença de tensão entre dois fios, ajudando a reduzir interferências.</p>
     <br>
-    <p>A alimentação dos equipamentos normalmente é separada da comunicação.</p>
+    <p>A alimentação dos equipamentos normalmente é separada da comunicação, ou seja, os fios utilizados para transmitir os dados não são responsáveis por fornecer energia aos dispositivos.</p>
     <br>
     <p>É recomendável utilizar cabos adequados, aterramento e blindagem quando necessário.</p>
+    <br>
+    <p>Também podem ser utilizados resistores de terminação de 120 Ω nas extremidades do barramento. Eles ajudam a evitar que os sinais retornem pelo cabo e prejudiquem a comunicação.</p>
+    <br>
+    <p>Os resistores de polarização (bias) ajudam a manter um nível lógico definido quando nenhum equipamento está transmitindo informações.</p>
+    <br>
+    <p>O Modbus RTU também pode utilizar o padrão RS-232, que normalmente permite a comunicação direta entre dois equipamentos. Porém, o RS-485 é mais utilizado em ambientes industriais.</p>
     <br>
     <br>
     <br>
@@ -88,23 +100,114 @@
     <br>
     <p>O mestre solicita informações e os escravos respondem quando são chamados.</p>
     <br>
-    <p>As mensagens possuem endereço do dispositivo, código da função, dados e um sistema de verificação de erros chamado CRC.</p>
+    <p>Cada equipamento possui um endereço de identificação, que pode variar de 1 até 247. O endereço 0 é utilizado para enviar mensagens a todos os dispositivos da rede, sendo chamado de broadcast.</p>
+    <br>
+    <p>As mensagens possuem endereço do dispositivo, código da função, dados e um sistema de verificação de erros chamado CRC-16.</p>
+    <br>
+    <p>O Modbus RTU também utiliza intervalos de silêncio entre as mensagens para identificar o início e o fim de cada transmissão.</p>
+    <br>
+    <p>O intervalo chamado t3.5 corresponde a pelo menos 3,5 tempos de caractere sem transmissão, indicando o início ou o fim de uma mensagem. Já o t1.5 representa o intervalo máximo permitido entre os caracteres de uma mesma mensagem.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Estrutura das mensagens</i></h2>
+    <br>
+    <p>Uma mensagem Modbus RTU é formada por quatro partes principais: <br>
+    <b>Endereço:</b> identifica o equipamento que receberá a mensagem. <br>
+    <b>Código da função:</b> informa qual operação deverá ser realizada. <br>
+    <b>Dados:</b> contém as informações que serão enviadas ou solicitadas. <br>
+    <b>CRC-16:</b> verifica se os dados foram transmitidos corretamente. 
+</p>
+    <br>
+    <p>O CRC-16 é um sistema de verificação que ajuda a identificar erros que podem acontecer durante a transmissão das informações.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Camada de aplicação: registradores e funções</i></h2>
+    <br>
+    <p>O Modbus RTU possui quatro tipos principais de armazenamento de informações: <br>
+    <b>Coils:</b> armazenam informações de 1 bit e permitem leitura e escrita. Podem representar estados de saídas digitais. <br>
+    <b>Discrete Inputs: </b>armazenam informações de 1 bit e permitem somente leitura. Podem representar estados de sensores digitais. <br>
+    <b>Input Registers:</b> armazenam informações de 16 bits e permitem somente leitura. Podem guardar valores de sensores. <br>
+    <b>Holding Registers:</b> armazenam informações de 16 bits e permitem leitura e escrita. Podem guardar configurações e valores de equipamentos. </p>
+    <br>
+    <p>Esses registradores permitem que os dispositivos compartilhem informações de maneira organizada.</p>
+    <br>
+    <p>Alguns equipamentos precisam armazenar valores maiores, como números inteiros de 32 bits ou números decimais. Nesses casos, são utilizados dois registradores consecutivos de 16 bits para formar uma única informação.</p>
+    <br>
+    <p>A ordem em que esses dados são armazenados pode variar de acordo com o fabricante. Essa organização é conhecida como endianness ou word swap.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Principais códigos de função</i></h2>
+    <br>
+    <p>Os códigos de função indicam qual operação o mestre deseja realizar no equipamento escravo.</p>
+    <br>
+    <p>
+    <b>0x01:</b> realiza a leitura de Coils. <br>
+    <b>0x02:</b> realiza a leitura de Discrete Inputs. <br>
+    <b>0x03:</b> realiza a leitura de Holding Registers. <br>
+    <b>0x04:</b> realiza a leitura de Input Registers. <br>
+    <b>0x05:</b> realiza a escrita de uma Coil. <br>
+    <b>0x06:</b> realiza a escrita de um Holding Register. <br>
+    <b>0x0F:</b> realiza a escrita de várias Coils. <br>
+    <b>0x10:</b> realiza a escrita de vários Holding Registers
+</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Tratamento de erros e exceções</i></h2>
+    <br>
+    <p>Quando um equipamento não consegue realizar uma solicitação, ele pode enviar uma mensagem de erro chamada exceção.</p>
+    <br>
+    <p>Os códigos mais comuns são: <br>
+    <b>01 - Função ilegal:</b> acontece quando o equipamento recebe uma função que não suporta. <br>
+    <b>02 - Endereço de dados ilegal:</b> ocorre quando o endereço solicitado não existe ou não pode ser acessado. <br>
+    <b>03 - Valor de dados ilegal:</b> acontece quando o valor enviado não é permitido. <br>
+    <b>04 - Falha no dispositivo escravo:</b> indica que ocorreu um problema interno no equipamento. </p>
+    <br>
+    <p>Essas mensagens ajudam a identificar problemas durante a comunicação.</p>
+    <br>
     <br>
     <br>
     <br>
     <h2><i>Velocidade, distância e desempenho</i></h2>
     <br>
-    <p>As velocidades mais comuns incluem 9.600, 19.200 e 38.400 bits por segundo, podendo existir outras configurações.</p>
+    <p>As velocidades mais comuns incluem 9.600, 19.200 e 38.400 bits por segundo, podendo existir outras configurações, como 57.600 e 115.200 bits por segundo.</p>
+    <br>
+    <p>Para que dois equipamentos consigam se comunicar, eles precisam utilizar as mesmas configurações de comunicação, como velocidade, quantidade de bits, paridade e bits de parada.</p>
+    <br>
+    <p>Uma configuração bastante comum é utilizar 8 bits de dados, paridade Even e 1 stop bit (8E1).</p>
     <br>
     <p>No RS-485, a distância pode chegar a aproximadamente 1.200 metros em condições adequadas, dependendo da velocidade, do cabo e da instalação.</p>
     <br>
+    <p>Quanto maior a velocidade de transmissão, menor tende a ser a distância máxima permitida.</p>
+    <br>
     <p>O Modbus RTU não é considerado uma rede de tempo real rigoroso, pois o tempo de resposta depende da quantidade de dispositivos e das solicitações realizadas.</p>
+    <br>
+    <p>O mestre consulta os equipamentos um por vez. Caso algum dispositivo não responda, pode ocorrer um atraso até que o tempo limite (timeout) seja atingido. Também é possível repetir a solicitação, procedimento conhecido como retry.</p>
+    <br>
+    <br>
+    <br>
+    <h2><i>Segurança cibernética</i></h2>
+    <br>
+    <p>O Modbus RTU foi desenvolvido para facilitar a comunicação entre equipamentos industriais, mas não possui mecanismos próprios de autenticação e criptografia.</p>
+    <br>
+    <p>Isso significa que ele não verifica, por conta própria, se quem está enviando uma mensagem é realmente um equipamento autorizado.</p>
+    <br>
+    <p>Por esse motivo, é importante proteger a rede industrial, controlar o acesso físico aos cabos, restringir conexões não autorizadas e utilizar equipamentos de segurança adequados.</p>
     <br>
     <br>
     <br>
     <h2><i>Nível na pirâmide da automação</i></h2>
     <br>
     <p>Atua principalmente no <b>nível de campo e controle</b>, conectando sensores, medidores, inversores e CLPs.</p>
+    <br>
+    <p>No nível de campo, permite a comunicação com sensores e dispositivos responsáveis por coletar informações do processo industrial.</p>
+    <br>
+    <p>No nível de controle, permite a troca de informações entre CLPs, inversores de frequência e outros equipamentos responsáveis pelo funcionamento das máquinas.</p>
+    <br>
+    <p>Dessa forma, o protocolo ajuda a conectar os equipamentos industriais e facilita o monitoramento e o controle dos processos.</p>
 </main>
 <footer>
     <br><br><br><br><br>
